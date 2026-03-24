@@ -38,6 +38,39 @@ it will display the location of control file.
 
 10. if i want to know what are my datafile
 ## <img width="515" height="312" alt="image" src="https://github.com/user-attachments/assets/36134b44-441b-4a37-b0e8-85ddf8d66a2c" />
+## <img width="615" height="331" alt="image" src="https://github.com/user-attachments/assets/c8ca0fcd-6a52-4883-8acb-adec3511f9b7" />
 ## <img width="610" height="268" alt="image" src="https://github.com/user-attachments/assets/c922ca10-e6fd-4e5d-bf1c-cc32b229869e" />
+
+11. We can see all the v$ views in the mount state
+## <img width="792" height="532" alt="image" src="https://github.com/user-attachments/assets/c7f7214b-cac2-4f12-bfd7-d8027e652f28" />
+12. if i want to know which is dynamic view? 875 dynamic view which starts with v$
+## <img width="857" height="548" alt="image" src="https://github.com/user-attachments/assets/fc4780f4-9819-4f14-b3f4-93d3a9598011" />
+if i want to know which is static view?  1012 static view
+## <img width="691" height="587" alt="image" src="https://github.com/user-attachments/assets/ba5db327-41b5-4ecf-97dc-955f8f3badd5" />
+
+13. If i want to see the redolog name 
+## <img width="487" height="172" alt="image" src="https://github.com/user-attachments/assets/0c13ae71-34aa-4c1b-b412-0ed89ab76b78" />
+14. if i want to know the instance name so that there is a view v$instance
+## <img width="715" height="552" alt="image" src="https://github.com/user-attachments/assets/ca00fe7e-6f21-46ba-be8a-06c330e9ee9f" />
+
+15. in the database how many users are there?
+## <img width="472" height="387" alt="image" src="https://github.com/user-attachments/assets/48e7e105-e330-43de-b924-ac82a8ef1cec" />
+16. if i want to see are there any current SCN or not?
+## <img width="521" height="453" alt="image" src="https://github.com/user-attachments/assets/4a3872da-372a-4382-bed8-6e3fb4224751" />
+17. if i want to know in my database how many groups and logs are there so that there is a view desc v$log
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
